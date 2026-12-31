@@ -1,0 +1,41 @@
+datasets: [adult, covertype, california_housing]
+seeds: [0, 1, 2, 3, 4]
+split_seed: 42
+models:
+  - {id: mlp, k: 1}
+  - {id: hgb, k: 1}
+  - {id: tabm, k: 1}
+  - {id: tabm, k: 4}
+  - {id: tabm, k: 8}
+  - {id: tabm, k: 16}
+extras:
+  - {id: constant, k: 1, seeds: [0]}
+  - {id: mlp_ensemble, k: 4, datasets: [adult]}
+training:
+  epochs: 60
+  patience: 10
+  batch_size: 1024
+  eval_batch_size: 4096
+  width: 128
+  depth: 2
+  dropout: 0.1
+  lr: 0.002
+  weight_decay: 0.0003
+  min_delta: 0.0
+  threads: 4
+  hgb_max_iter: 200
+  hgb_learning_rate: 0.1
+  hgb_max_leaf_nodes: 31
+  inference_repeats: 3
+dataset_options:
+  covertype:
+    batch_size: 2048
+    eval_batch_size: 4096
+smoke:
+  limit: 2000
+  seeds: [0]
+  training:
+    epochs: 2
+    patience: 2
+    hgb_max_iter: 4
+    inference_repeats: 1

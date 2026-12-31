@@ -1,0 +1,16 @@
+dataset,model,k,device,n_seeds,n_parameters_mean,n_parameters_std,n_parameters_n,train_seconds_mean,train_seconds_std,train_seconds_n,inference_seconds_mean,inference_seconds_std,inference_seconds_n,inference_ms_per_sample_mean,inference_ms_per_sample_std,inference_ms_per_sample_n,peak_rss_mb_mean,peak_rss_mb_std,peak_rss_mb_n,peak_cuda_allocated_mb_mean,peak_cuda_allocated_mb_std,peak_cuda_allocated_mb_n,checkpoint_bytes_mean,checkpoint_bytes_std,checkpoint_bytes_n,best_epoch_mean,best_epoch_std,best_epoch_n,n_epochs_mean,n_epochs_std,n_epochs_n
+adult,constant,1,cpu,1,,,0,0.00305611,,1,0.0002317,,1,3.1622765e-05,,1,504.48828,,1,,,0,583,,1,,,0,,,0
+adult,hgb,1,cpu,1,,,0,1.8764574,,1,0.015764074,,1,0.0021515046,,1,531.65234,,1,,,0,286816,,1,75,,1,,,0
+adult,mlp,1,cpu,1,30722,,1,3.0628528,,1,0.001726817,,1,0.00023567859,,1,477.37891,,1,,,0,126329,,1,4,,1,14,,1
+adult,mlp_ensemble,4,cpu,1,122888,,1,8.4187526,,1,0.009828763,,1,0.0013414444,,1,504.55469,,1,,,0,499637,,1,,,0,56,,1
+adult,tabm,1,cpu,1,31214,,1,2.555939,,1,0.001867396,,1,0.00025486502,,1,531.88672,,1,,,0,129461,,1,5,,1,15,,1
+adult,tabm,4,cpu,1,34232,,1,11.674769,,1,0.013346426,,1,0.0018215403,,1,532.89844,,1,,,0,141557,,1,12,,1,22,,1
+adult,tabm,8,cpu,1,38256,,1,23.088532,,1,0.024666777,,1,0.0033665589,,1,585.875,,1,,,0,157685,,1,12,,1,22,,1
+adult,tabm,16,cpu,1,46304,,1,99.863725,,1,0.095526546,,1,0.013037607,,1,662.04297,,1,,,0,189877,,1,31,,1,41,,1
+california_housing,constant,1,cpu,1,,,0,0.001047937,,1,1.8658e-05,,1,6.0264858e-06,,1,493.12891,,1,,,0,411,,1,,,0,,,0
+california_housing,hgb,1,cpu,1,,,0,0.77150609,,1,0.013213076,,1,0.0042677894,,1,492.78125,,1,,,0,741192,,1,200,,1,,,0
+california_housing,mlp,1,cpu,1,17793,,1,4.3310428,,1,0.000843388,,1,0.00027241214,,1,491.62109,,1,,,0,74617,,1,59,,1,60,,1
+california_housing,tabm,1,cpu,1,18185,,1,4.6713763,,1,0.000976704,,1,0.00031547287,,1,493.02734,,1,,,0,77365,,1,60,,1,60,,1
+california_housing,tabm,4,cpu,1,20516,,1,13.529892,,1,0.002306675,,1,0.00074505006,,1,502.97266,,1,,,0,86709,,1,60,,1,60,,1
+california_housing,tabm,8,cpu,1,23624,,1,22.051249,,1,0.004383318,,1,0.0014158004,,1,541.37891,,1,,,0,99125,,1,59,,1,60,,1
+california_housing,tabm,16,cpu,1,29840,,1,51.735906,,1,0.024950432,,1,0.0080589251,,1,597.00391,,1,,,0,124021,,1,60,,1,60,,1

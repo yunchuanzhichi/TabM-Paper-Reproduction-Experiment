@@ -1,0 +1,76 @@
+Requirement already satisfied: torch<3,>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 1)) (2.12.0)
+Collecting tabm==0.0.3
+  Downloading tabm-0.0.3-py3-none-any.whl (17 kB)
+Requirement already satisfied: numpy<3,>=1.26 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 3)) (1.26.4)
+Requirement already satisfied: pandas<4,>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 4)) (2.3.3)
+Requirement already satisfied: scikit-learn<2,>=1.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 5)) (1.7.2)
+Requirement already satisfied: PyYAML<7,>=6 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 6)) (6.0.3)
+Collecting matplotlib<4,>=3.8
+  Downloading matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 150.4 kB/s eta 0:00:00
+Requirement already satisfied: joblib<2,>=1.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 8)) (1.5.3)
+Requirement already satisfied: psutil<8,>=5.9 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 9)) (7.2.2)
+Requirement already satisfied: threadpoolctl<4,>=3.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 10)) (3.6.0)
+Requirement already satisfied: filelock<5,>=3.15 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 11)) (3.29.0)
+Collecting rtdl_num_embeddings<0.1,>=0.0.12
+  Downloading rtdl_num_embeddings-0.0.12-py3-none-any.whl (13 kB)
+Requirement already satisfied: typing_extensions<5,>=4.6.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from tabm==0.0.3->-r requirements.txt (line 2)) (4.15.0)
+Requirement already satisfied: sympy>=1.13.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: fsspec>=0.8.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (2026.2.0)
+Requirement already satisfied: nvidia-cublas<=13.1.1.3,>=13.1.0.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.1.1.3)
+Requirement already satisfied: networkx>=2.5.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.4.2)
+Requirement already satisfied: nvidia-nccl-cu13==2.29.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (2.29.7)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.2.0)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.4.5)
+Requirement already satisfied: nvidia-cudnn-cu13==9.20.0.48 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (9.20.0.48)
+Requirement already satisfied: setuptools<82 in ./.venv-cuda/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (79.0.1)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (0.8.1)
+Requirement already satisfied: cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.2)
+Requirement already satisfied: triton==3.7.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.7.0)
+Requirement already satisfied: jinja2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.0.4.66)
+Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.88)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.85)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.88)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.96)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (10.4.0.35)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.6.3.3)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.0.0.61)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (1.15.1.6)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.85)
+Requirement already satisfied: tzdata>=2022.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2026.2)
+Requirement already satisfied: pytz>=2020.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2026.2)
+Requirement already satisfied: python-dateutil>=2.8.2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2.9.0.post0)
+Requirement already satisfied: scipy>=1.8.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from scikit-learn<2,>=1.7->-r requirements.txt (line 5)) (1.15.3)
+Collecting cycler>=0.10
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Requirement already satisfied: pillow>=8 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (12.2.0)
+Collecting contourpy>=1.0.1
+  Downloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (325 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 325.0/325.0 kB 179.9 kB/s eta 0:00:00
+Requirement already satisfied: packaging>=20.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (26.0)
+Collecting pyparsing>=3
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.4/126.4 kB 237.8 kB/s eta 0:00:00
+Collecting fonttools>=4.22.0
+  Downloading fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 129.1 kB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1
+  Downloading kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 182.3 kB/s eta 0:00:00
+Requirement already satisfied: cuda-pathfinder~=1.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-bindings<14,>=13.0.3->torch<3,>=2.0->-r requirements.txt (line 1)) (1.5.4)
+Requirement already satisfied: six>=1.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas<4,>=2.0->-r requirements.txt (line 4)) (1.17.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from sympy>=1.13.3->torch<3,>=2.0->-r requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from jinja2->torch<3,>=2.0->-r requirements.txt (line 1)) (3.0.3)
+Installing collected packages: pyparsing, kiwisolver, fonttools, cycler, contourpy, matplotlib, rtdl_num_embeddings, tabm
+Successfully installed contourpy-1.3.2 cycler-0.12.1 fonttools-4.65.0 kiwisolver-1.5.1 matplotlib-3.10.9 pyparsing-3.3.3 rtdl_num_embeddings-0.0.12 tabm-0.0.3
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /data/tabm-3090/TabM_Project/.venv-cuda/bin/python -m pip install --upgrade pip
+PyTorch 2.12.0+cu130 TabM 0.0.3 CUDA True
+NVIDIA GeForce RTX 3090
+adult: 48,842 rows, 14 original features, UCI Adult (adult.data then adult.test)
+covertype: 581,012 rows, 54 original features, UCI Covertype (original row order)
+/data/miniconda3/envs/glm/lib/python3.10/site-packages/sklearn/datasets/_base.py:1518: UserWarning: Retry downloading from url: https://ndownloader.figshare.com/files/5976036
+  warnings.warn(f"Retry downloading from url: {remote.url}")
+california_housing: California Housing unavailable. Place scikit-learn's original cal_housing.tgz archive at /data/tabm-3090/TabM_Project/data/raw/california_housing/cal_housing.tgz. Fetch error: HTTP Error 403: Forbidden

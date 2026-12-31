@@ -1,0 +1,154 @@
+Profile=smoke device=cuda:0 runs=8 results=/data/tabm-3090/TabM_Project/results/smoke
+[START] adult/mlp/seed-0
+[COMPLETED] adult/mlp/seed-0 1/8
+[START] adult/hgb/seed-0
+[COMPLETED] adult/hgb/seed-0 2/8
+[START] adult/tabm_k01/seed-0
+[COMPLETED] adult/tabm_k01/seed-0 3/8
+[START] adult/tabm_k04/seed-0
+[COMPLETED] adult/tabm_k04/seed-0 4/8
+[START] covertype/mlp/seed-0
+[COMPLETED] covertype/mlp/seed-0 5/8
+[START] covertype/hgb/seed-0
+[COMPLETED] covertype/hgb/seed-0 6/8
+[START] covertype/tabm_k01/seed-0
+[COMPLETED] covertype/tabm_k01/seed-0 7/8
+[START] covertype/tabm_k04/seed-0
+[COMPLETED] covertype/tabm_k04/seed-0 8/8
+Summary: {'completed': 8, 'resumed': 0, 'failed': 0, 'busy': 0}
+Profile=main device=cuda:0 runs=67 results=/data/tabm-3090/TabM_Project/results/main
+[START] adult/mlp/seed-0
+[COMPLETED] adult/mlp/seed-0 1/67
+[START] adult/mlp/seed-1
+[COMPLETED] adult/mlp/seed-1 2/67
+[START] adult/mlp/seed-2
+[COMPLETED] adult/mlp/seed-2 3/67
+[START] adult/mlp/seed-3
+[COMPLETED] adult/mlp/seed-3 4/67
+[START] adult/mlp/seed-4
+[COMPLETED] adult/mlp/seed-4 5/67
+[START] adult/hgb/seed-0
+[COMPLETED] adult/hgb/seed-0 6/67
+[START] adult/hgb/seed-1
+[COMPLETED] adult/hgb/seed-1 7/67
+[START] adult/hgb/seed-2
+[COMPLETED] adult/hgb/seed-2 8/67
+[START] adult/hgb/seed-3
+[COMPLETED] adult/hgb/seed-3 9/67
+[START] adult/hgb/seed-4
+[COMPLETED] adult/hgb/seed-4 10/67
+[START] adult/tabm_k01/seed-0
+[COMPLETED] adult/tabm_k01/seed-0 11/67
+[START] adult/tabm_k01/seed-1
+[COMPLETED] adult/tabm_k01/seed-1 12/67
+[START] adult/tabm_k01/seed-2
+[COMPLETED] adult/tabm_k01/seed-2 13/67
+[START] adult/tabm_k01/seed-3
+[COMPLETED] adult/tabm_k01/seed-3 14/67
+[START] adult/tabm_k01/seed-4
+[COMPLETED] adult/tabm_k01/seed-4 15/67
+[START] adult/tabm_k04/seed-0
+[COMPLETED] adult/tabm_k04/seed-0 16/67
+[START] adult/tabm_k04/seed-1
+[COMPLETED] adult/tabm_k04/seed-1 17/67
+[START] adult/tabm_k04/seed-2
+[COMPLETED] adult/tabm_k04/seed-2 18/67
+[START] adult/tabm_k04/seed-3
+[COMPLETED] adult/tabm_k04/seed-3 19/67
+[START] adult/tabm_k04/seed-4
+[COMPLETED] adult/tabm_k04/seed-4 20/67
+[START] adult/tabm_k08/seed-0
+[COMPLETED] adult/tabm_k08/seed-0 21/67
+[START] adult/tabm_k08/seed-1
+[COMPLETED] adult/tabm_k08/seed-1 22/67
+[START] adult/tabm_k08/seed-2
+[COMPLETED] adult/tabm_k08/seed-2 23/67
+[START] adult/tabm_k08/seed-3
+[COMPLETED] adult/tabm_k08/seed-3 24/67
+[START] adult/tabm_k08/seed-4
+[COMPLETED] adult/tabm_k08/seed-4 25/67
+[START] adult/tabm_k16/seed-0
+[COMPLETED] adult/tabm_k16/seed-0 26/67
+[START] adult/tabm_k16/seed-1
+[COMPLETED] adult/tabm_k16/seed-1 27/67
+[START] adult/tabm_k16/seed-2
+[COMPLETED] adult/tabm_k16/seed-2 28/67
+[START] adult/tabm_k16/seed-3
+[COMPLETED] adult/tabm_k16/seed-3 29/67
+[START] adult/tabm_k16/seed-4
+[COMPLETED] adult/tabm_k16/seed-4 30/67
+[START] adult/constant/seed-0
+[COMPLETED] adult/constant/seed-0 31/67
+[START] adult/mlp_ensemble_k04/seed-0
+[COMPLETED] adult/mlp_ensemble_k04/seed-0 32/67
+[START] adult/mlp_ensemble_k04/seed-1
+[COMPLETED] adult/mlp_ensemble_k04/seed-1 33/67
+[START] adult/mlp_ensemble_k04/seed-2
+[COMPLETED] adult/mlp_ensemble_k04/seed-2 34/67
+[START] adult/mlp_ensemble_k04/seed-3
+[COMPLETED] adult/mlp_ensemble_k04/seed-3 35/67
+[START] adult/mlp_ensemble_k04/seed-4
+[COMPLETED] adult/mlp_ensemble_k04/seed-4 36/67
+[START] covertype/mlp/seed-0
+[COMPLETED] covertype/mlp/seed-0 37/67
+[START] covertype/mlp/seed-1
+[COMPLETED] covertype/mlp/seed-1 38/67
+[START] covertype/mlp/seed-2
+[COMPLETED] covertype/mlp/seed-2 39/67
+[START] covertype/mlp/seed-3
+[COMPLETED] covertype/mlp/seed-3 40/67
+[START] covertype/mlp/seed-4
+[COMPLETED] covertype/mlp/seed-4 41/67
+[START] covertype/hgb/seed-0
+[COMPLETED] covertype/hgb/seed-0 42/67
+[START] covertype/hgb/seed-1
+[COMPLETED] covertype/hgb/seed-1 43/67
+[START] covertype/hgb/seed-2
+[COMPLETED] covertype/hgb/seed-2 44/67
+[START] covertype/hgb/seed-3
+[COMPLETED] covertype/hgb/seed-3 45/67
+[START] covertype/hgb/seed-4
+[COMPLETED] covertype/hgb/seed-4 46/67
+[START] covertype/tabm_k01/seed-0
+[COMPLETED] covertype/tabm_k01/seed-0 47/67
+[START] covertype/tabm_k01/seed-1
+[COMPLETED] covertype/tabm_k01/seed-1 48/67
+[START] covertype/tabm_k01/seed-2
+[COMPLETED] covertype/tabm_k01/seed-2 49/67
+[START] covertype/tabm_k01/seed-3
+[COMPLETED] covertype/tabm_k01/seed-3 50/67
+[START] covertype/tabm_k01/seed-4
+[COMPLETED] covertype/tabm_k01/seed-4 51/67
+[START] covertype/tabm_k04/seed-0
+[COMPLETED] covertype/tabm_k04/seed-0 52/67
+[START] covertype/tabm_k04/seed-1
+[COMPLETED] covertype/tabm_k04/seed-1 53/67
+[START] covertype/tabm_k04/seed-2
+[COMPLETED] covertype/tabm_k04/seed-2 54/67
+[START] covertype/tabm_k04/seed-3
+[COMPLETED] covertype/tabm_k04/seed-3 55/67
+[START] covertype/tabm_k04/seed-4
+[COMPLETED] covertype/tabm_k04/seed-4 56/67
+[START] covertype/tabm_k08/seed-0
+[COMPLETED] covertype/tabm_k08/seed-0 57/67
+[START] covertype/tabm_k08/seed-1
+[COMPLETED] covertype/tabm_k08/seed-1 58/67
+[START] covertype/tabm_k08/seed-2
+[COMPLETED] covertype/tabm_k08/seed-2 59/67
+[START] covertype/tabm_k08/seed-3
+[COMPLETED] covertype/tabm_k08/seed-3 60/67
+[START] covertype/tabm_k08/seed-4
+[COMPLETED] covertype/tabm_k08/seed-4 61/67
+[START] covertype/tabm_k16/seed-0
+[COMPLETED] covertype/tabm_k16/seed-0 62/67
+[START] covertype/tabm_k16/seed-1
+[COMPLETED] covertype/tabm_k16/seed-1 63/67
+[START] covertype/tabm_k16/seed-2
+[COMPLETED] covertype/tabm_k16/seed-2 64/67
+[START] covertype/tabm_k16/seed-3
+[COMPLETED] covertype/tabm_k16/seed-3 65/67
+[START] covertype/tabm_k16/seed-4
+[COMPLETED] covertype/tabm_k16/seed-4 66/67
+[START] covertype/constant/seed-0
+[COMPLETED] covertype/constant/seed-0 67/67
+Summary: {'completed': 67, 'resumed': 0, 'failed': 0, 'busy': 0}

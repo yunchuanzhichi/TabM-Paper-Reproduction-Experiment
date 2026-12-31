@@ -1,0 +1,286 @@
+Waiting for PID 522302 to finish.
+Requirement already satisfied: torch<3,>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 1)) (2.12.0)
+Requirement already satisfied: tabm==0.0.3 in ./.venv-cuda/lib/python3.10/site-packages (from -r requirements.txt (line 2)) (0.0.3)
+Requirement already satisfied: numpy<3,>=1.26 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 3)) (1.26.4)
+Requirement already satisfied: pandas<4,>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 4)) (2.3.3)
+Requirement already satisfied: scikit-learn<2,>=1.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 5)) (1.7.2)
+Requirement already satisfied: PyYAML<7,>=6 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 6)) (6.0.3)
+Requirement already satisfied: matplotlib<4,>=3.8 in ./.venv-cuda/lib/python3.10/site-packages (from -r requirements.txt (line 7)) (3.10.9)
+Requirement already satisfied: joblib<2,>=1.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 8)) (1.5.3)
+Requirement already satisfied: psutil<8,>=5.9 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 9)) (7.2.2)
+Requirement already satisfied: threadpoolctl<4,>=3.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 10)) (3.6.0)
+Requirement already satisfied: filelock<5,>=3.15 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from -r requirements.txt (line 11)) (3.29.0)
+Requirement already satisfied: rtdl_num_embeddings<0.1,>=0.0.12 in ./.venv-cuda/lib/python3.10/site-packages (from tabm==0.0.3->-r requirements.txt (line 2)) (0.0.12)
+Requirement already satisfied: typing_extensions<5,>=4.6.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from tabm==0.0.3->-r requirements.txt (line 2)) (4.15.0)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.2.0)
+Requirement already satisfied: setuptools<82 in ./.venv-cuda/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (79.0.1)
+Requirement already satisfied: nvidia-cudnn-cu13==9.20.0.48 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (9.20.0.48)
+Requirement already satisfied: nvidia-cublas<=13.1.1.3,>=13.1.0.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.1.1.3)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (0.8.1)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.4.5)
+Requirement already satisfied: nvidia-nccl-cu13==2.29.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (2.29.7)
+Requirement already satisfied: fsspec>=0.8.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (2026.2.0)
+Requirement already satisfied: networkx>=2.5.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.4.2)
+Requirement already satisfied: jinja2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.2)
+Requirement already satisfied: sympy>=1.13.3 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: triton==3.7.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from torch<3,>=2.0->-r requirements.txt (line 1)) (3.7.0)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.96)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (10.4.0.35)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.0.0.61)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.85)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.88)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (12.6.3.3)
+Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.88)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (13.0.85)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-toolkit[cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2->torch<3,>=2.0->-r requirements.txt (line 1)) (1.15.1.6)
+Requirement already satisfied: pytz>=2020.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2026.2)
+Requirement already satisfied: tzdata>=2022.7 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2026.2)
+Requirement already satisfied: python-dateutil>=2.8.2 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from pandas<4,>=2.0->-r requirements.txt (line 4)) (2.9.0.post0)
+Requirement already satisfied: scipy>=1.8.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from scikit-learn<2,>=1.7->-r requirements.txt (line 5)) (1.15.3)
+Requirement already satisfied: contourpy>=1.0.1 in ./.venv-cuda/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (1.3.2)
+Requirement already satisfied: pillow>=8 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (12.2.0)
+Requirement already satisfied: pyparsing>=3 in ./.venv-cuda/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (3.3.3)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./.venv-cuda/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (26.0)
+Requirement already satisfied: fonttools>=4.22.0 in ./.venv-cuda/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (4.65.0)
+Requirement already satisfied: cycler>=0.10 in ./.venv-cuda/lib/python3.10/site-packages (from matplotlib<4,>=3.8->-r requirements.txt (line 7)) (0.12.1)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from cuda-bindings<14,>=13.0.3->torch<3,>=2.0->-r requirements.txt (line 1)) (1.5.4)
+Requirement already satisfied: six>=1.5 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas<4,>=2.0->-r requirements.txt (line 4)) (1.17.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from sympy>=1.13.3->torch<3,>=2.0->-r requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /data/miniconda3/envs/glm/lib/python3.10/site-packages (from jinja2->torch<3,>=2.0->-r requirements.txt (line 1)) (3.0.3)
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /data/tabm-3090/TabM_Project/.venv-cuda/bin/python -m pip install --upgrade pip
+PyTorch 2.12.0+cu130 TabM 0.0.3 CUDA True
+NVIDIA GeForce RTX 3090
+adult: 48,842 rows, 14 original features, UCI Adult (adult.data then adult.test)
+covertype: 581,012 rows, 54 original features, UCI Covertype (original row order)
+california_housing: 20,640 rows, 8 original features, StatLib / scikit-learn California Housing
+Profile=smoke device=cuda:0 runs=12 results=/data/tabm-3090/TabM_Project/results/smoke
+[START] adult/mlp/seed-0
+[RESUMED] adult/mlp/seed-0 1/12
+[START] adult/hgb/seed-0
+[RESUMED] adult/hgb/seed-0 2/12
+[START] adult/tabm_k01/seed-0
+[RESUMED] adult/tabm_k01/seed-0 3/12
+[START] adult/tabm_k04/seed-0
+[RESUMED] adult/tabm_k04/seed-0 4/12
+[START] covertype/mlp/seed-0
+[RESUMED] covertype/mlp/seed-0 5/12
+[START] covertype/hgb/seed-0
+[RESUMED] covertype/hgb/seed-0 6/12
+[START] covertype/tabm_k01/seed-0
+[RESUMED] covertype/tabm_k01/seed-0 7/12
+[START] covertype/tabm_k04/seed-0
+[RESUMED] covertype/tabm_k04/seed-0 8/12
+[START] california_housing/mlp/seed-0
+[COMPLETED] california_housing/mlp/seed-0 9/12
+[START] california_housing/hgb/seed-0
+[COMPLETED] california_housing/hgb/seed-0 10/12
+[START] california_housing/tabm_k01/seed-0
+[COMPLETED] california_housing/tabm_k01/seed-0 11/12
+[START] california_housing/tabm_k04/seed-0
+[COMPLETED] california_housing/tabm_k04/seed-0 12/12
+Summary: {'completed': 4, 'resumed': 8, 'failed': 0, 'busy': 0}
+Profile=main device=cuda:0 runs=98 results=/data/tabm-3090/TabM_Project/results/main
+[START] adult/mlp/seed-0
+[RESUMED] adult/mlp/seed-0 1/98
+[START] adult/mlp/seed-1
+[RESUMED] adult/mlp/seed-1 2/98
+[START] adult/mlp/seed-2
+[RESUMED] adult/mlp/seed-2 3/98
+[START] adult/mlp/seed-3
+[RESUMED] adult/mlp/seed-3 4/98
+[START] adult/mlp/seed-4
+[RESUMED] adult/mlp/seed-4 5/98
+[START] adult/hgb/seed-0
+[RESUMED] adult/hgb/seed-0 6/98
+[START] adult/hgb/seed-1
+[RESUMED] adult/hgb/seed-1 7/98
+[START] adult/hgb/seed-2
+[RESUMED] adult/hgb/seed-2 8/98
+[START] adult/hgb/seed-3
+[RESUMED] adult/hgb/seed-3 9/98
+[START] adult/hgb/seed-4
+[RESUMED] adult/hgb/seed-4 10/98
+[START] adult/tabm_k01/seed-0
+[RESUMED] adult/tabm_k01/seed-0 11/98
+[START] adult/tabm_k01/seed-1
+[RESUMED] adult/tabm_k01/seed-1 12/98
+[START] adult/tabm_k01/seed-2
+[RESUMED] adult/tabm_k01/seed-2 13/98
+[START] adult/tabm_k01/seed-3
+[RESUMED] adult/tabm_k01/seed-3 14/98
+[START] adult/tabm_k01/seed-4
+[RESUMED] adult/tabm_k01/seed-4 15/98
+[START] adult/tabm_k04/seed-0
+[RESUMED] adult/tabm_k04/seed-0 16/98
+[START] adult/tabm_k04/seed-1
+[RESUMED] adult/tabm_k04/seed-1 17/98
+[START] adult/tabm_k04/seed-2
+[RESUMED] adult/tabm_k04/seed-2 18/98
+[START] adult/tabm_k04/seed-3
+[RESUMED] adult/tabm_k04/seed-3 19/98
+[START] adult/tabm_k04/seed-4
+[RESUMED] adult/tabm_k04/seed-4 20/98
+[START] adult/tabm_k08/seed-0
+[RESUMED] adult/tabm_k08/seed-0 21/98
+[START] adult/tabm_k08/seed-1
+[RESUMED] adult/tabm_k08/seed-1 22/98
+[START] adult/tabm_k08/seed-2
+[RESUMED] adult/tabm_k08/seed-2 23/98
+[START] adult/tabm_k08/seed-3
+[RESUMED] adult/tabm_k08/seed-3 24/98
+[START] adult/tabm_k08/seed-4
+[RESUMED] adult/tabm_k08/seed-4 25/98
+[START] adult/tabm_k16/seed-0
+[RESUMED] adult/tabm_k16/seed-0 26/98
+[START] adult/tabm_k16/seed-1
+[RESUMED] adult/tabm_k16/seed-1 27/98
+[START] adult/tabm_k16/seed-2
+[RESUMED] adult/tabm_k16/seed-2 28/98
+[START] adult/tabm_k16/seed-3
+[RESUMED] adult/tabm_k16/seed-3 29/98
+[START] adult/tabm_k16/seed-4
+[RESUMED] adult/tabm_k16/seed-4 30/98
+[START] adult/constant/seed-0
+[RESUMED] adult/constant/seed-0 31/98
+[START] adult/mlp_ensemble_k04/seed-0
+[RESUMED] adult/mlp_ensemble_k04/seed-0 32/98
+[START] adult/mlp_ensemble_k04/seed-1
+[RESUMED] adult/mlp_ensemble_k04/seed-1 33/98
+[START] adult/mlp_ensemble_k04/seed-2
+[RESUMED] adult/mlp_ensemble_k04/seed-2 34/98
+[START] adult/mlp_ensemble_k04/seed-3
+[RESUMED] adult/mlp_ensemble_k04/seed-3 35/98
+[START] adult/mlp_ensemble_k04/seed-4
+[RESUMED] adult/mlp_ensemble_k04/seed-4 36/98
+[START] covertype/mlp/seed-0
+[RESUMED] covertype/mlp/seed-0 37/98
+[START] covertype/mlp/seed-1
+[RESUMED] covertype/mlp/seed-1 38/98
+[START] covertype/mlp/seed-2
+[RESUMED] covertype/mlp/seed-2 39/98
+[START] covertype/mlp/seed-3
+[RESUMED] covertype/mlp/seed-3 40/98
+[START] covertype/mlp/seed-4
+[RESUMED] covertype/mlp/seed-4 41/98
+[START] covertype/hgb/seed-0
+[RESUMED] covertype/hgb/seed-0 42/98
+[START] covertype/hgb/seed-1
+[RESUMED] covertype/hgb/seed-1 43/98
+[START] covertype/hgb/seed-2
+[RESUMED] covertype/hgb/seed-2 44/98
+[START] covertype/hgb/seed-3
+[RESUMED] covertype/hgb/seed-3 45/98
+[START] covertype/hgb/seed-4
+[RESUMED] covertype/hgb/seed-4 46/98
+[START] covertype/tabm_k01/seed-0
+[RESUMED] covertype/tabm_k01/seed-0 47/98
+[START] covertype/tabm_k01/seed-1
+[RESUMED] covertype/tabm_k01/seed-1 48/98
+[START] covertype/tabm_k01/seed-2
+[RESUMED] covertype/tabm_k01/seed-2 49/98
+[START] covertype/tabm_k01/seed-3
+[RESUMED] covertype/tabm_k01/seed-3 50/98
+[START] covertype/tabm_k01/seed-4
+[RESUMED] covertype/tabm_k01/seed-4 51/98
+[START] covertype/tabm_k04/seed-0
+[RESUMED] covertype/tabm_k04/seed-0 52/98
+[START] covertype/tabm_k04/seed-1
+[RESUMED] covertype/tabm_k04/seed-1 53/98
+[START] covertype/tabm_k04/seed-2
+[RESUMED] covertype/tabm_k04/seed-2 54/98
+[START] covertype/tabm_k04/seed-3
+[RESUMED] covertype/tabm_k04/seed-3 55/98
+[START] covertype/tabm_k04/seed-4
+[RESUMED] covertype/tabm_k04/seed-4 56/98
+[START] covertype/tabm_k08/seed-0
+[RESUMED] covertype/tabm_k08/seed-0 57/98
+[START] covertype/tabm_k08/seed-1
+[RESUMED] covertype/tabm_k08/seed-1 58/98
+[START] covertype/tabm_k08/seed-2
+[RESUMED] covertype/tabm_k08/seed-2 59/98
+[START] covertype/tabm_k08/seed-3
+[RESUMED] covertype/tabm_k08/seed-3 60/98
+[START] covertype/tabm_k08/seed-4
+[RESUMED] covertype/tabm_k08/seed-4 61/98
+[START] covertype/tabm_k16/seed-0
+[RESUMED] covertype/tabm_k16/seed-0 62/98
+[START] covertype/tabm_k16/seed-1
+[RESUMED] covertype/tabm_k16/seed-1 63/98
+[START] covertype/tabm_k16/seed-2
+[RESUMED] covertype/tabm_k16/seed-2 64/98
+[START] covertype/tabm_k16/seed-3
+[RESUMED] covertype/tabm_k16/seed-3 65/98
+[START] covertype/tabm_k16/seed-4
+[RESUMED] covertype/tabm_k16/seed-4 66/98
+[START] covertype/constant/seed-0
+[RESUMED] covertype/constant/seed-0 67/98
+[START] california_housing/mlp/seed-0
+[COMPLETED] california_housing/mlp/seed-0 68/98
+[START] california_housing/mlp/seed-1
+[COMPLETED] california_housing/mlp/seed-1 69/98
+[START] california_housing/mlp/seed-2
+[COMPLETED] california_housing/mlp/seed-2 70/98
+[START] california_housing/mlp/seed-3
+[COMPLETED] california_housing/mlp/seed-3 71/98
+[START] california_housing/mlp/seed-4
+[COMPLETED] california_housing/mlp/seed-4 72/98
+[START] california_housing/hgb/seed-0
+[COMPLETED] california_housing/hgb/seed-0 73/98
+[START] california_housing/hgb/seed-1
+[COMPLETED] california_housing/hgb/seed-1 74/98
+[START] california_housing/hgb/seed-2
+[COMPLETED] california_housing/hgb/seed-2 75/98
+[START] california_housing/hgb/seed-3
+[COMPLETED] california_housing/hgb/seed-3 76/98
+[START] california_housing/hgb/seed-4
+[COMPLETED] california_housing/hgb/seed-4 77/98
+[START] california_housing/tabm_k01/seed-0
+[COMPLETED] california_housing/tabm_k01/seed-0 78/98
+[START] california_housing/tabm_k01/seed-1
+[COMPLETED] california_housing/tabm_k01/seed-1 79/98
+[START] california_housing/tabm_k01/seed-2
+[COMPLETED] california_housing/tabm_k01/seed-2 80/98
+[START] california_housing/tabm_k01/seed-3
+[COMPLETED] california_housing/tabm_k01/seed-3 81/98
+[START] california_housing/tabm_k01/seed-4
+[COMPLETED] california_housing/tabm_k01/seed-4 82/98
+[START] california_housing/tabm_k04/seed-0
+[COMPLETED] california_housing/tabm_k04/seed-0 83/98
+[START] california_housing/tabm_k04/seed-1
+[COMPLETED] california_housing/tabm_k04/seed-1 84/98
+[START] california_housing/tabm_k04/seed-2
+[COMPLETED] california_housing/tabm_k04/seed-2 85/98
+[START] california_housing/tabm_k04/seed-3
+[COMPLETED] california_housing/tabm_k04/seed-3 86/98
+[START] california_housing/tabm_k04/seed-4
+[COMPLETED] california_housing/tabm_k04/seed-4 87/98
+[START] california_housing/tabm_k08/seed-0
+[COMPLETED] california_housing/tabm_k08/seed-0 88/98
+[START] california_housing/tabm_k08/seed-1
+[COMPLETED] california_housing/tabm_k08/seed-1 89/98
+[START] california_housing/tabm_k08/seed-2
+[COMPLETED] california_housing/tabm_k08/seed-2 90/98
+[START] california_housing/tabm_k08/seed-3
+[COMPLETED] california_housing/tabm_k08/seed-3 91/98
+[START] california_housing/tabm_k08/seed-4
+[COMPLETED] california_housing/tabm_k08/seed-4 92/98
+[START] california_housing/tabm_k16/seed-0
+[COMPLETED] california_housing/tabm_k16/seed-0 93/98
+[START] california_housing/tabm_k16/seed-1
+[COMPLETED] california_housing/tabm_k16/seed-1 94/98
+[START] california_housing/tabm_k16/seed-2
+[COMPLETED] california_housing/tabm_k16/seed-2 95/98
+[START] california_housing/tabm_k16/seed-3
+[COMPLETED] california_housing/tabm_k16/seed-3 96/98
+[START] california_housing/tabm_k16/seed-4
+[COMPLETED] california_housing/tabm_k16/seed-4 97/98
+[START] california_housing/constant/seed-0
+[COMPLETED] california_housing/constant/seed-0 98/98
+Summary: {'completed': 31, 'resumed': 67, 'failed': 0, 'busy': 0}
+Summarized 90/90 main runs and 8 extra runs in /data/tabm-3090/TabM_Project/results/tables.
+Generated 6 figures from completed runs in /data/tabm-3090/TabM_Project/results/figures.

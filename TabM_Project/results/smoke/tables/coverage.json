@@ -1,0 +1,14 @@
+{
+  "profile": "smoke",
+  "expected_main_runs": 18,
+  "completed_main_runs": 18,
+  "extra_runs": 4,
+  "seeds": [
+    0
+  ],
+  "complete": true,
+  "missing_main_runs": [],
+  "unsuccessful_metric_files": [],
+  "missing_member_prediction_runs": [],
+  "missing_error_prediction_runs": []
+}

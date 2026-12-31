@@ -1,0 +1,18 @@
+{
+  "profile": "main",
+  "expected_main_runs": 90,
+  "completed_main_runs": 90,
+  "extra_runs": 8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "complete": true,
+  "missing_main_runs": [],
+  "unsuccessful_metric_files": [],
+  "missing_member_prediction_runs": [],
+  "missing_error_prediction_runs": []
+}

@@ -1,0 +1,487 @@
+{
+  "profile": "main",
+  "expected_main_runs": 90,
+  "completed_main_runs": 12,
+  "extra_runs": 3,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "complete": false,
+  "missing_main_runs": [
+    {
+      "dataset": "adult",
+      "model": "hgb",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "hgb",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "hgb",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "hgb",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "adult",
+      "model": "mlp",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "mlp",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "mlp",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "mlp",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 4,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 4,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 4,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 4,
+      "seed": 4
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 8,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 8,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 8,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 8,
+      "seed": 4
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 16,
+      "seed": 1
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 16,
+      "seed": 2
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 16,
+      "seed": 3
+    },
+    {
+      "dataset": "adult",
+      "model": "tabm",
+      "k": 16,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "hgb",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "hgb",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "hgb",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "hgb",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "mlp",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "mlp",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "mlp",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "mlp",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 4,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 4,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 4,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 4,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 8,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 8,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 8,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 8,
+      "seed": 4
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 16,
+      "seed": 1
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 16,
+      "seed": 2
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 16,
+      "seed": 3
+    },
+    {
+      "dataset": "california_housing",
+      "model": "tabm",
+      "k": 16,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "hgb",
+      "k": 1,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "hgb",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "hgb",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "hgb",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "hgb",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "mlp",
+      "k": 1,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "mlp",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "mlp",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "mlp",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "mlp",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 1,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 1,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 1,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 1,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 1,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 4,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 4,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 4,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 4,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 4,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 8,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 8,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 8,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 8,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 8,
+      "seed": 4
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 16,
+      "seed": 0
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 16,
+      "seed": 1
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 16,
+      "seed": 2
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 16,
+      "seed": 3
+    },
+    {
+      "dataset": "covertype",
+      "model": "tabm",
+      "k": 16,
+      "seed": 4
+    }
+  ],
+  "unsuccessful_metric_files": [],
+  "missing_member_prediction_runs": [],
+  "missing_error_prediction_runs": []
+}

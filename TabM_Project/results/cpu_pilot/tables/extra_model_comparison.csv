@@ -1,0 +1,4 @@
+dataset,model,k,n_seeds,test_accuracy_mean,test_accuracy_std,test_accuracy_n,test_roc_auc_mean,test_roc_auc_std,test_roc_auc_n,test_macro_f1_mean,test_macro_f1_std,test_macro_f1_n,test_log_loss_mean,test_log_loss_std,test_log_loss_n,test_rmse_mean,test_rmse_std,test_rmse_n,test_mae_mean,test_mae_std,test_mae_n,test_r2_mean,test_r2_std,test_r2_n
+adult,constant,1,1,0.76074792,,1,0.5,,1,0.43205953,,1,0.55021629,,1,,,0,,,0,,,0
+adult,mlp_ensemble,4,1,0.85710386,,1,0.91108533,,1,0.79103082,,1,0.31142788,,1,,,0,,,0,,,0
+california_housing,constant,1,1,,,0,,,0,,,0,,,0,1.1499222,,1,0.9117738,,1,-8.1062317e-06,,1

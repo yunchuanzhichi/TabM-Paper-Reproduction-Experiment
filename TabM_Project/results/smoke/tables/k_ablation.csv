@@ -1,0 +1,13 @@
+dataset,model,k,n_seeds,test_accuracy_mean,test_accuracy_std,test_accuracy_n,test_roc_auc_mean,test_roc_auc_std,test_roc_auc_n,test_macro_f1_mean,test_macro_f1_std,test_macro_f1_n,test_log_loss_mean,test_log_loss_std,test_log_loss_n,test_rmse_mean,test_rmse_std,test_rmse_n,test_mae_mean,test_mae_std,test_mae_n,test_r2_mean,test_r2_std,test_r2_n,primary_metric,paired_seeds,improvement_vs_k1_mean,improvement_vs_k1_std
+adult,tabm,1,1,0.76,,1,0.69091131,,1,0.43181818,,1,0.58682786,,1,,,0,,,0,,,0,roc_auc,1,0,
+adult,tabm,4,1,0.76,,1,0.79306774,,1,0.43181818,,1,0.60423202,,1,,,0,,,0,,,0,roc_auc,1,0.10215643,
+adult,tabm,8,1,0.76,,1,0.77278265,,1,0.43181818,,1,0.61276518,,1,,,0,,,0,,,0,roc_auc,1,0.081871345,
+adult,tabm,16,1,0.76,,1,0.79172758,,1,0.43181818,,1,0.62290026,,1,,,0,,,0,,,0,roc_auc,1,0.10081628,
+california_housing,tabm,1,1,,,0,,,0,,,0,,,0,1.3814856,,1,0.72048339,,1,-0.48936975,,1,rmse,1,0,
+california_housing,tabm,4,1,,,0,,,0,,,0,,,0,1.0775605,,1,0.77257592,,1,0.09386462,,1,rmse,1,0.30392516,
+california_housing,tabm,8,1,,,0,,,0,,,0,,,0,1.0859459,,1,0.79194024,,1,0.079706907,,1,rmse,1,0.29553974,
+california_housing,tabm,16,1,,,0,,,0,,,0,,,0,1.0636498,,1,0.80717512,,1,0.11710894,,1,rmse,1,0.31783581,
+covertype,tabm,1,1,0.49,,1,0.49969946,,1,0.10110865,,1,1.7334841,,1,,,0,,,0,,,0,accuracy,1,0,
+covertype,tabm,4,1,0.54333333,,1,0.52219948,,1,0.14048943,,1,1.8168152,,1,,,0,,,0,,,0,accuracy,1,0.053333333,
+covertype,tabm,8,1,0.48666667,,1,0.40476152,,1,0.093529789,,1,1.8305824,,1,,,0,,,0,,,0,accuracy,1,-0.0033333333,
+covertype,tabm,16,1,0.48333333,,1,0.47548945,,1,0.0937298,,1,1.8512491,,1,,,0,,,0,,,0,accuracy,1,-0.0066666667,

@@ -1,0 +1,8 @@
+dataset,model,k,disagreement_definition,error_definition,n_seeds,member_disagreement_mean,member_disagreement_std,member_disagreement_n,mean_error_correlation_mean,mean_error_correlation_std,mean_error_correlation_n
+adult,mlp_ensemble,4,pairwise_class_disagreement_rate,misclassification,1,0.016377781,,1,0.93330736,,1
+adult,tabm,4,pairwise_class_disagreement_rate,misclassification,1,0.020381238,,1,0.91666415,,1
+adult,tabm,8,pairwise_class_disagreement_rate,misclassification,1,0.019487609,,1,0.91993043,,1
+adult,tabm,16,pairwise_class_disagreement_rate,misclassification,1,0.026133934,,1,0.89262489,,1
+california_housing,tabm,4,mean_pairwise_absolute_difference,residual,1,0.079971351,,1,0.97874339,,1
+california_housing,tabm,8,mean_pairwise_absolute_difference,residual,1,0.087771572,,1,0.97343108,,1
+california_housing,tabm,16,mean_pairwise_absolute_difference,residual,1,0.086826786,,1,0.97540569,,1
