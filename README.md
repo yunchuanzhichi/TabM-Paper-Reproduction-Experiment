@@ -1,6 +1,6 @@
 # TabM 课程期末项目
 
-基于 `tabm==0.0.3` 的官方模型，在 Adult、Covertype、California Housing 上比较普通 MLP、HistGradientBoosting 和不同成员数量的 TabM。实验设计来自课程执行计划。指导书第 13–15 页待用原件核对。
+基于 `tabm==0.0.3` 的官方模型，在 Adult、Covertype、California Housing 上比较普通 MLP、HistGradientBoosting 和不同成员数量的 TabM。
 
 ## 云服务器运行
 
@@ -64,7 +64,6 @@ python scripts/plot_results.py --allow-partial
 - 每次成功实验保存 `metrics.json`、`run.log`、`history.csv`、检查点及 `predictions.npz`。每条结果记录数据集、配置、种子、三组样本数、依赖版本及划分摘要。
 - `results/tables` 保存均值、标准差、样本数、配置对比与成员差异数据。
 - `results/figures` 保存由真实运行记录生成的图表。汇总默认要求完整正式网格。
-- `paper` 包含课程报告稿与答辩要点。正式实验完成后，从汇总表填写数据、结果解释和人工核验记录，再生成提交版报告与幻灯片。
 
 ## 参考资料
 
